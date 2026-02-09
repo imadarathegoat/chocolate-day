@@ -1,0 +1,91 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html,body {
+    height: 100%;
+  margin: 0;
+  font-family: 'Trebuchet MS', sans-serif;
+  background: radial-gradient(circle, #4e342e, #1b0f0a);
+  color: #fff;
+}
+
+body {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 10px;
+  min-height: 100vh;
+}
+
+.card {
+  background: rgba(0,0,0,0.45);
+  border-radius: 25px;
+  text-align: center;
+  width: 95%;
+  max-width: 700px;
+  padding: 20px 30px;
+  box-shadow: 0 0 40px rgba(0,0,0,0.6);
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start; 
+}
+
+.main-title {
+  font-size: 2.5rem;
+  margin-bottom: 20px;
+}
+
+.hint {
+  font-size: 1.2rem;
+  margin-bottom: 30px;
+  opacity: 0.85;
+}
+
+.choices button {
+  margin: 10px;
+  padding: 12px 20px;
+  border-radius: 30px;
+  border: none;
+  background: #8d6e63;
+  color: white;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.choices button:hover {
+  transform: scale(1.1);
+  background: #a1887f;
+}
+
+#result {
+  margin-top: 25px;
+}
+
+#title {
+  font-size: 1.5rem;
+  color: #ffccbc;
+  margin-bottom: 10px;
+}
+
+#typing {
+  line-height: 1.6;
+  word-wrap: break-word;
+  white-space: pre-wrap;
+  font-size: 1rem;
+  min-height: 25vh;
+}
+
+.choco {
+  position: absolute;
+  font-size: 24px;
+  animation: blast 1.8s ease-out forwards;
+}
+
+@keyframes blast {
+  from {transform: translateY(0) scale(1); opacity:1;}
+  to {transform: translateY(-120px) scale(0.2); opacity:0;}
+}

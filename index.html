@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Chocolate Day for Ammu</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="card">
+      <h1 class="main-title">Happy Chocolate Day Ammu 🍫</h1>
+      <p class="hint">Pick a chocolate and see the magic ✨</p>
+
+      <div class="choices">
+        <button onclick="selectChocolate('dark')">🍫 Dark</button>
+        <button onclick="selectChocolate('milk')">🍬 Milk</button>
+        <button onclick="selectChocolate('white')">🍦 White</button>
+      </div>
+
+      <div id="result" class="hidden">
+        <h2 id="title"></h2>
+        <p id="typing"></p>
+      </div>
+    </div>
+
+    <div id="blast"></div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
